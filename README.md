@@ -61,3 +61,7 @@ python3 solver/solve.py out/p112/scene.png out/p112/picture.png out/p112/answer.
 ```
 
 solve.py calls Amazon Bedrock only when `--llm` is given. Without it, the puzzle is solved by the program alone.
+
+## License
+
+MIT License
