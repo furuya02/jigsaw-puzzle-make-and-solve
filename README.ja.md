@@ -61,3 +61,7 @@ python3 solver/solve.py out/p112/scene.png out/p112/picture.png out/p112/answer.
 ```
 
 solve.py は、`--llm` を付けたときだけ Amazon Bedrock を呼びます。付けなければ、プログラムだけで解きます。
+
+## ライセンス
+
+MIT License
